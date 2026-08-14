@@ -8,14 +8,18 @@ I'm learning by building practical projects, documenting what I learn, and shari
 
 ## What I'm Working On
 
-* **Linux:** Debian, Bash, system administration fundamentals, and LPIC-1 preparation
-* **Containers:** Docker and Docker Compose
-* **CI/CD:** GitHub Actions and automated testing
-* **Container Registries:** GitHub Container Registry (GHCR)
+* **Linux & Systems:** Debian, Bash, system administration, and LPIC-1 preparation
+* **Containers:** Docker, Docker Compose, and production containerization
+* **CI/CD:** GitHub Actions, automated testing, and automated image publishing
 * **Networking:** Linux and container networking fundamentals
-* **Next:** Deployment, infrastructure automation, monitoring, and cloud technologies
+* **Infrastructure:** Deployment, automation, monitoring, and service reliability
+* **Cloud:** Building toward cloud infrastructure and modern deployment workflows
 
 ---
+
+## Projects
+
+### [Health API](https://github.com/alirezajafarlou/health-api)
 
 A lightweight service monitoring application with a web dashboard and REST API, built with Node.js, Express, and PostgreSQL.
 
