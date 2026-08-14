@@ -17,24 +17,27 @@ I'm learning by building practical projects, documenting what I learn, and shari
 
 ---
 
-## Projects
-
-### [Health API](https://github.com/alirezajafarlou/health-api)
-
-A small Node.js REST API built as a practical introduction to containerization and CI/CD.
+A lightweight service monitoring application with a web dashboard and REST API, built with Node.js, Express, and PostgreSQL.
 
 **Highlights:**
 
-* Node.js REST API with health-check endpoints
-* Automated endpoint testing with Jest
+* Web-based service monitoring dashboard
+* Register, edit, delete, and search monitored services
+* HTTP/HTTPS health checks with timeout handling
+* Real-time healthy / unhealthy service status
+* PostgreSQL persistence
+* REST API for service management
+* Light and dark dashboard themes
+* Automated testing with Jest and Supertest
 * Dockerized with Docker and Docker Compose
 * Optimized production Docker image using `node:24-bookworm-slim`
 * Production image excludes development dependencies
+* ESLint and Prettier for code quality
 * GitHub Actions CI pipeline
 * Automated Docker image publishing to GHCR
 * Docker image optimized from approximately **1.7 GB to 410 MB**
 
-**Stack:** `Node.js` · `Express` · `Jest` · `Docker` · `Docker Compose` · `GitHub Actions` · `GHCR`
+**Stack:** `Node.js` · `Express` · `PostgreSQL` · `Jest` · `Supertest` · `Docker` · `Docker Compose` · `GitHub Actions` · `GHCR`
 
 ---
 
