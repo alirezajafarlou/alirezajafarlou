@@ -69,8 +69,8 @@ A hardened HTTP/HTTPS service monitoring microservice and web dashboard built wi
 
 <div align="center">
   <p>
-    <img height="185" src="./stats.svg" alt="Alireza Jafarlou GitHub Stats" />
-    <img height="185" src="./langs.svg" alt="Top Languages" />
+    <img width="447" src="./stats.svg" alt="Alireza Jafarlou GitHub Stats" />
+    <img width="377" src="./langs.svg" alt="Top Languages" />
   </p>
   <p>
     <img width="830" src="./streak.svg" alt="GitHub Streak" />
