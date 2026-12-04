@@ -13,53 +13,59 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout profile repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
       - name: Install PHP CLI
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends php-cli php-curl php-mbstring php-xml
+        run: sudo apt-get update && sudo-apt-get install -y --no-install-recommends php-cli php-curl php-mbstring php-xml
 
       - name: Generate Stats & Top Languages SVGs
         env:
           PAT_1: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git clone --depth 1 https://github.com/anuraghazra/github-readme-stats.git /tmp/grs
-          cd /tmp/grs && npm ci --omit=dev
-          node -e '
-            const fs = require("fs");
-            const statsApi = require("/tmp/grs/api/index.js");
-            const langsApi = require("/tmp/grs/api/top-langs.js");
+          cd /tmp/grs && npm ci --omit=dev --ignore-scripts
+          node --input-type=module -e '
+            import fs from "node:fs";
+            const { default: statsApi } = await import("/tmp/grs/api/index.js");
+            const { default: langsApi } = await import("/tmp/grs/api/top-langs.js");
 
             const mockRes = (outPath) => ({
-              setHeader: () => {},
-              send: (svg) => fs.writeFileSync(outPath, svg)
+              statusCode: 200,
+              status(code) { this.statusCode = code; return this; },
+              setHeader() { return this; },
+              send(body) {
+                if (this.statusCode >= 400 || !String(body).includes("<svg")) {
+                  throw new Error(`Invalid SVG output for ${outPath}: ${body}`);
+                }
+                fs.writeFileSync(outPath, body);
+                return this;
+              }
             });
 
-            (async () => {
-              await statsApi({
-                query: {
-                  username: "alirezajafarlou",
-                  show_icons: "true",
-                  bg_color: "000000",
-                  title_color: "ffffff",
-                  text_color: "a1a1aa",
-                  icon_color: "ffffff",
-                  border_color: "27272a",
-                  border_radius: "0"
-                }
-              }, mockRes("${{ github.workspace }}/stats.svg"));
+            await statsApi({
+              query: {
+                username: "alirezajafarlou",
+                show_icons: "true",
+                bg_color: "000000",
+                title_color: "ffffff",
+                text_color: "a1a1aa",
+                icon_color: "ffffff",
+                border_color: "27272a",
+                border_radius: "0"
+              }
+            }, mockRes("${{ github.workspace }}/stats.svg"));
 
-              await langsApi({
-                query: {
-                  username: "alirezajafarlou",
-                  layout: "compact",
-                  bg_color: "000000",
-                  title_color: "ffffff",
-                  text_color: "a1a1aa",
-                  border_color: "27272a",
-                  border_radius: "0"
-                }
-              }, mockRes("${{ github.workspace }}/langs.svg"));
-            })();
+            await langsApi({
+              query: {
+                username: "alirezajafarlou",
+                layout: "compact",
+                bg_color: "000000",
+                title_color: "ffffff",
+                text_color: "a1a1aa",
+                border_color: "27272a",
+                border_radius: "0"
+              }
+            }, mockRes("${{ github.workspace }}/langs.svg"));
           '
 
       - name: Generate Streak SVG
@@ -67,24 +73,12 @@ jobs:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git clone --depth 1 https://github.com/DenverCoder1/github-readme-streak-stats.git /tmp/streak
-          php -d display_errors=0 -r '
-            chdir("/tmp/streak/src");
-            $_GET = [
-              "user" => "alirezajafarlou",
-              "background" => "000000",
-              "border" => "27272a",
-              "stroke" => "27272a",
-              "ring" => "ffffff",
-              "fire" => "ffffff",
-              "currStreakNum" => "ffffff",
-              "sideNums" => "ffffff",
-              "currStreakLabel" => "a1a1aa",
-              "sideLabels" => "a1a1aa",
-              "dates" => "71717a",
-              "border_radius" => "0"
-            ];
-            require "index.php";
-          ' > "${{ github.workspace }}/streak.svg"
+          php -d variables_order=EGPCS -S 127.0.0.1:8080 -t /tmp/streak/src >/dev/null 2>&1 &
+          PHP_PID=$!
+          trap "kill $PHP_PID 2>/dev/null || true" EXIT
+          sleep 2
+          curl -fsSL "http://127.0.0.1:8080/?user=alirezajafarlou&background=000000&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a&border_radius=0" -o "${{ github.workspace }}/streak.svg"
+          grep -q "<svg" "${{ github.workspace }}/streak.svg"
 
       - name: Commit updated SVGs
         run: |
