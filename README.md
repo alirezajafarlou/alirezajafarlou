@@ -39,7 +39,43 @@ A hardened HTTP/HTTPS service monitoring microservice and web dashboard built wi
 - Production Docker image built on `node:24-bookworm-slim` excluding dev dependencies, reducing image size from **1.7 GB to 410 MB**
 - Automated CI/CD pipeline via GitHub Actions running ESLint, Prettier, Jest, and Supertest before publishing images to GHCR
 
-**Stack:** `Node.js` | `Express` | `PostgreSQL` | `Docker` | `Docker Compose` | `GitHub Actions` | `GHCR` | `Jest` | `Supertest`
+## Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/LINUX-000000?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/ARCH_LINUX-000000?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/DEBIAN-000000?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
+  <img src="https://img.shields.io/badge/BASH-000000?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/DOCKER-000000?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GITHUB_ACTIONS-000000?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/GIT-000000?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/NGINX-000000?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/CLOUDFLARE-000000?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/OPENSTACK-000000?style=flat-square&logo=openstack&logoColor=white" alt="OpenStack" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-000000?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/REDIS-000000?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/SQLITE-000000?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/NODE.JS-000000?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/EXPRESS-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/JEST-000000?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+</p>
+
+---
+
+## GitHub Stats
+
+<div align="center">
+  <p>
+    <img height="185" src="https://github-readme-stats.vercel.app/api?username=alirezajafarlou&show_icons=true&bg_color=000000&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff&border_color=27272a&border_radius=0" alt="Alireza Jafarlou GitHub Stats" />
+    <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alirezajafarlou&layout=compact&bg_color=000000&title_color=ffffff&text_color=a1a1aa&border_color=27272a&border_radius=0" alt="Top Languages" />
+  </p>
+  <p>
+    <img width="830" src="https://streak-stats.demolab.com?user=alirezajafarlou&background=000000&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a&border_radius=0" alt="GitHub Streak" />
+  </p>
+</div>
 
 ---
 
