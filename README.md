@@ -1,70 +1,62 @@
-# Hi, I'm Alireza
+<div align="center">
+  <a href="https://mr-alj.is-a.dev">
+    <img src="./banner.svg" alt="Alireza Jafarlou - DevOps and Cloud Infrastructure Engineer" width="100%" />
+  </a>
+</div>
 
-I'm an aspiring **DevOps Engineer** building my foundation in Linux, containerization, automation, and infrastructure.
+# Alireza Jafarlou
 
-I'm learning by building practical projects, documenting what I learn, and sharing the problems, mistakes, and solutions along the way.
+**DevOps & Cloud Infrastructure Engineer** focused on CI/CD pipeline automation, container isolation, Linux system internals, and reliable cloud deployments.
 
----
+I build practical infrastructure projects, document problems and root-cause fixes along the way, and optimize for clean, reproducible workflows.
 
-## What I'm Working On
-
-* **Linux & Systems:** Debian, Bash, system administration, and LPIC-1 preparation
-* **Containers:** Docker, Docker Compose, and production containerization
-* **CI/CD:** GitHub Actions, automated testing, and automated image publishing
-* **Networking:** Linux and container networking fundamentals
-* **Infrastructure:** Deployment, automation, monitoring, and service reliability
-* **Cloud:** Building toward cloud infrastructure and modern deployment workflows
+**Command Center:** [mr-alj.is-a.dev](https://mr-alj.is-a.dev)
 
 ---
 
-## Projects
+## Core Focus
 
-### [Health API](https://github.com/alirezajafarlou/health-api)
+- **Linux & Systems:** Arch (EndeavourOS) and Debian administration, Bash/Zsh automation, `systemd`, and LPIC-1 fundamentals
+- **Containers:** Docker, multi-container Docker Compose architectures, non-root Alpine/slim builds, and image size optimization
+- **CI/CD & GitOps:** GitHub Actions, automated test gates, linting, and automated container publishing to GHCR
+- **Networking & Edge Security:** Nginx reverse proxies, Cloudflare DNS, TLS 1.3 (ACME), UFW firewall hardening, and SSRF defenses
+- **Cloud & Infrastructure:** OpenStack IaaS, KVM virtual machines, PostgreSQL and Redis persistence, and zero-downtime deployments
 
-A lightweight service monitoring application with a web dashboard and REST API, built with Node.js, Express, and PostgreSQL.
+---
 
-**Highlights:**
+## Featured System
 
-* Web-based service monitoring dashboard
-* Register, edit, delete, and search monitored services
-* HTTP/HTTPS health checks with timeout handling
-* Real-time healthy / unhealthy service status
-* PostgreSQL persistence
-* REST API for service management
-* Light and dark dashboard themes
-* Automated testing with Jest and Supertest
-* Dockerized with Docker and Docker Compose
-* Optimized production Docker image using `node:24-bookworm-slim`
-* Production image excludes development dependencies
-* ESLint and Prettier for code quality
-* GitHub Actions CI pipeline
-* Automated Docker image publishing to GHCR
-* Docker image optimized from approximately **1.7 GB to 410 MB**
+### [Health API](https://github.com/alirezajafarlou/health-api) | [Live Spec](https://mr-alj.is-a.dev/health-api/)
 
-**Stack:** `Node.js` · `Express` · `PostgreSQL` · `Jest` · `Supertest` · `Docker` · `Docker Compose` · `GitHub Actions` · `GHCR`
+A hardened HTTP/HTTPS service monitoring microservice and web dashboard built with Node.js, Express, and PostgreSQL.
+
+**Technical Highlights:**
+
+- Automated background HTTP/HTTPS health checks with configurable timeout handling and real-time status tracking
+- REST API and web dashboard (monochrome light/dark themes) to register, search, edit, and delete monitored endpoints
+- PostgreSQL persistence with normalized service and check history storage
+- SSRF protection blocking RFC 1918 private IPv4/IPv6 ranges and DNS rebinding probes
+- Production Docker image built on `node:24-bookworm-slim` excluding dev dependencies, reducing image size from **1.7 GB to 410 MB**
+- Automated CI/CD pipeline via GitHub Actions running ESLint, Prettier, Jest, and Supertest before publishing images to GHCR
+
+**Stack:** `Node.js` | `Express` | `PostgreSQL` | `Docker` | `Docker Compose` | `GitHub Actions` | `GHCR` | `Jest` | `Supertest`
 
 ---
 
 ## Learning in Public
 
-I document my technical journey step-by-step, including:
+I maintain a public engineering log documenting infrastructure setups, debugging sessions, Linux internals, and deployment notes:
 
-* Things I learn
-* Projects I build
-* Bugs I encounter
-* Problems I solve
-* Infrastructure experiments
-* Technical notes and practical setups
-
-### Public Log
-
-**Telegram:** [@aljdev](https://t.me/aljdevlog)
+- **Public Log:** [@aljdevlog](https://t.me/aljdevlog)
 
 ---
 
 ## Connect
 
-* **Telegram:** [@aljdev](https://t.me/aljdev)
-* **LinkedIn:** Coming soon
+- **Portfolio & Shell:** [mr-alj.is-a.dev](https://mr-alj.is-a.dev)
+- **LinkedIn:** [linkedin.com/in/alirezajafarlou](https://linkedin.com/in/alirezajafarlou)
+- **Telegram (Work):** [@alirezajafarlouwork](https://t.me/alirezajafarlouwork)
+- **Telegram (Personal):** [@aljdev](https://t.me/aljdev)
+- **Email:** `alirezajafarlou.work@gmail.com`
 
 > *Building in public — one bug, fix, and deployment at a time.*
