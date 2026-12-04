@@ -69,11 +69,11 @@ A hardened HTTP/HTTPS service monitoring microservice and web dashboard built wi
 
 <div align="center">
   <p>
-    <img height="185" src="https://github-readme-stats.vercel.app/api?username=alirezajafarlou&show_icons=true&bg_color=000000&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff&border_color=27272a&border_radius=0" alt="Alireza Jafarlou GitHub Stats" />
-    <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alirezajafarlou&layout=compact&bg_color=000000&title_color=ffffff&text_color=a1a1aa&border_color=27272a&border_radius=0" alt="Top Languages" />
+    <img height="185" src="./stats.svg" alt="Alireza Jafarlou GitHub Stats" />
+    <img height="185" src="./langs.svg" alt="Top Languages" />
   </p>
   <p>
-    <img width="830" src="https://streak-stats.demolab.com?user=alirezajafarlou&background=000000&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a&border_radius=0" alt="GitHub Streak" />
+    <img width="830" src="./streak.svg" alt="GitHub Streak" />
   </p>
 </div>
 
