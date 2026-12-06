@@ -75,8 +75,8 @@ Hardened HTTP/HTTPS uptime monitoring microservice and web dashboard built with 
 
 <div align="center">
   <p>
-    <img width="447" src="./stats.svg" alt="Alireza Jafarlou GitHub Stats" />
-    <img width="377" src="./langs.svg" alt="Top Languages" />
+    <img height="182" src="./stats.svg" alt="Alireza Jafarlou GitHub Stats" />
+    <img height="182" src="./langs.svg" alt="Top Languages" />
   </p>
   <p>
     <img width="830" src="./streak.svg" alt="GitHub Streak" />
