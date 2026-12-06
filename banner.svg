@@ -16,6 +16,10 @@
     <clipPath id="term-clip">
       <rect x="34" y="144" width="496" height="64" rx="10" />
     </clipPath>
+    <!-- Clip for ALJ avatar rounded corners -->
+    <clipPath id="avatar-clip">
+      <rect x="34" y="75" width="54" height="54" rx="14" />
+    </clipPath>
   </defs>
 
   <style>
@@ -78,8 +82,8 @@
   <text x="906" y="38" text-anchor="middle" fill="#f0f0f2" font-size="8.5" class="mono">⌘K</text>
 
   <!-- Left Column: Profile Header -->
-  <rect x="34" y="75" width="54" height="54" rx="14" fill="#000000" stroke="#2c2c36" stroke-width="1" />
-  <text x="61" y="106" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700" letter-spacing="0.08em" class="mono">ALJ</text>
+  <image x="34" y="75" width="54" height="54" clip-path="url(#avatar-clip)" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAAAAACqDQgRAAAE4UlEQVRo3u2Ye1BUVRzHv8s+eC6ggiAQqViCCOYSPlDQHFCHQiubcQJxKlNLzTFj0smGHgY6zmQ1mWZlijnt1KSjxmjIY4QxIEseYinsArvIsg8uu3cfsOwuu7c/Vm2mGdp77+Kd/riff3Znzv2dz/n99txzzh6Ah4eHh4eHh4eHh4cjhP6FixKcY5wNtUS1kysXXrJR38TTfzzAH9fC/aEORRj950V+uCLeE7cHdVq5yaxwxQV7nY7kRDZj5+3h6GrSzols08yq7Cb9IMWFbHZxi3DaFSvJIIS9rDC2fkWjyuDmQvZoYUdQTKVliEkMa9na6c3La3p0jBYrtrLI9f0hgefNBKMgtrIlss6M8zqNG5AIHrYsYF3QHEs1aQKe+GmXnzvH+JJg7+djKsrx9pNSAOuoa0l0c2OY2dZvowAAuYlouElYAVzdcWqKPwvs+OQYFFkSAMGXKO1mmQQAIHgk6qG44hupo1khADIIz5HsaMbxdMsYECmBeM9idQNhB7Bsyh9X9N5pH5EVNNE5pR9vPbti2wh1cmkEgMCf7W9lhnhb1vTIJtj1VNdou460UvqXkwUA0vR1efdPA/uM66UTWsbULyLKS46EhuGGykABeGHyVcLgbRLKjLZ7faSs9VVQOrNWuj/uwDVbhsjjbhwyA8jbou8kXN62+VldFgcAiAtLx3o7/ntzo5PZi/kVTbqigtregdtGN/D8idh+D+ltCt8XaxK6AEQf+hJfhYfSLei4xLa1PTN7l71qs/ZydhiEmwZtbnnOvSVqj3vsWAaA5Mvumg1ZCX6d1QAArzgPLnidbH5u28jhNISVDreftu6d6W3KHaRMuxOA5a0jX+fLJvnqyfdYxAWmmyvL+j5XU9CYU06+e73cM6KyAQASyz1Dmi6roPj7qQflvX+Z/JdFzx1atlfzcbciQJj4RmW+/LBqmtFkB4Cg0pQLAXf07jePEh/U9XSN+uzK92yUSqOTOw53Ka1m8Xbc+eg3PRltsDoBYGORnJT+KXx/e/NxVa+exg/iW2ZoWdJ0Rqkk8MuB9NYW3cDdGTHKkTEAi0pvXXzNYnpnVWXFgJKk4aJD3Jq8+ZMAQDgrNTEUWGg+miwAYuuJrc+qbIrRE6vn+T/lHyCOlNz7JgCAp0fLZgCiT12fZG13UI5juamBNDuis4K4HtSIAoBIWJxA0ZbqKiJT4jx1VqN0TaDsX4Q4zWNYXKY+3R+ei3NnNQraxzkW77yQco7GHgo53qt9Nf5XuVZJ/+jIQuaQSKXliypaVAUbDRUD3XRryI7ltqpzDvmqpDwN9UMO87MBM8IrKft3+alz2yjrzlRGlWExQSy7b5E3tIYj89CpIDwPOTMgMClBVOKmPJ9l0n3D/CNbr7Zoi2cxC2K53UV9KDzn+b2P2Z8YtrJt2fLwwAYjg2sJ9izQNxYpWvLjGIaxyixwd/CZWYm1g0YuZKsLLvWs1Fwf8r03+y+T7rBdnJleoxlkGshGlptTo11lrh+ycSCTbLDXJmVX9+kZ3O2wls1Z1qJbP1xDmBlHspDlTG6WLa1U6xgnxkImkFksxepagmQ+TOYy8VRR4fQfNRrmibGQUa7QtLomHZuVivmFiUec1njqbg+T27j70L8L+qcYj8eYuzlZggEAwWLOVDw8PDw8PDw8PP8P/gbTus3ewFeU1gAAAABJRU5ErkJggg==" />
+  <rect x="34" y="75" width="54" height="54" rx="14" fill="none" stroke="#2c2c36" stroke-width="1" />
   <!-- Avatar Badge -->
   <rect x="52" y="119" width="42" height="14" rx="4" fill="#ffffff" />
   <text x="73" y="128.5" text-anchor="middle" fill="#000000" font-size="7.5" font-weight="700" letter-spacing="0.06em" class="mono">DEVOPS</text>
