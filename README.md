@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://mr-alj.is-a.dev">
-    <img src="./banner.svg?v=2" alt="Alireza Jafarlou - DevOps and Cloud Infrastructure Engineer" width="100%" />
+    <img src="./banner.svg?v=3" alt="Alireza Jafarlou - DevOps and Cloud Infrastructure Engineer" width="100%" />
   </a>
 </div>
 
