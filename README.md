@@ -2,70 +2,76 @@
   <a href="https://mr-alj.is-a.dev">
     <img src="./banner.svg?v=3" alt="Alireza Jafarlou - DevOps and Cloud Infrastructure Engineer" width="100%" />
   </a>
+
+  <br />
+
+  Automating CI/CD delivery pipelines, container isolation, Linux system internals, and reliable cloud deployments.  
+  Documenting root-cause fixes and reproducible infrastructure workflows in public.
+
+  <br />
+
+  <a href="https://mr-alj.is-a.dev">
+    <img src="https://img.shields.io/badge/COMMAND_CENTER-mr--alj.is--a.dev-ffffff?style=flat-square&logo=gnubash&logoColor=000000&labelColor=ffffff&color=121216" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/alirezajafarlou">
+    <img src="https://img.shields.io/badge/LINKEDIN-alirezajafarlou-121216?style=flat-square&logo=linkedin&logoColor=white&labelColor=121216&color=0a0a0d" alt="LinkedIn" />
+  </a>
+  <a href="https://t.me/alirezajafarlouwork">
+    <img src="https://img.shields.io/badge/TELEGRAM-@alirezajafarlouwork-121216?style=flat-square&logo=telegram&logoColor=white&labelColor=121216&color=0a0a0d" alt="Telegram" />
+  </a>
+  <a href="mailto:alirezajafarlou.work@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-alirezajafarlou.work-121216?style=flat-square&logo=gmail&logoColor=white&labelColor=121216&color=0a0a0d" alt="Email" />
+  </a>
 </div>
-
-# Alireza Jafarlou
-
-**DevOps & Cloud Infrastructure Engineer** focused on CI/CD pipeline automation, container isolation, Linux system internals, and reliable cloud deployments.
-
-I build practical infrastructure projects, document problems and root-cause fixes along the way, and optimize for clean, reproducible workflows.
-
-**Command Center:** [mr-alj.is-a.dev](https://mr-alj.is-a.dev)
 
 ---
 
 ## Core Focus
 
-- **Linux & Systems:** Arch (EndeavourOS) and Debian administration, Bash/Zsh automation, `systemd`, and LPIC-1 fundamentals
-- **Containers:** Docker, multi-container Docker Compose architectures, non-root Alpine/slim builds, and image size optimization
-- **CI/CD & GitOps:** GitHub Actions, automated test gates, linting, and automated container publishing to GHCR
-- **Networking & Edge Security:** Nginx reverse proxies, Cloudflare DNS, TLS 1.3 (ACME), UFW firewall hardening, and SSRF defenses
-- **Cloud & Infrastructure:** OpenStack IaaS, KVM virtual machines, PostgreSQL and Redis persistence, and zero-downtime deployments
+| Domain | Stack & Capabilities |
+| :--- | :--- |
+| **Linux & Systems** | Arch (EndeavourOS) & Debian administration, Bash/Zsh automation, `systemd`, LPIC-1 internals |
+| **Containers** | Docker, multi-container Compose stacks, non-root slim builds, image size optimization |
+| **CI/CD & GitOps** | GitHub Actions, automated test/lint gates, GHCR container publishing |
+| **Networking & Edge** | Nginx reverse proxies, Cloudflare Anycast DNS, TLS 1.3 (ACME), UFW & SSRF hardening |
+| **Cloud & Data** | OpenStack IaaS, KVM virtual machines, PostgreSQL & Redis persistence, zero-downtime rollouts |
 
 ---
 
 ## Featured System
 
-### [Health API](https://github.com/alirezajafarlou/health-api) | [Live Spec](https://mr-alj.is-a.dev/health-api/)
+### [Health API](https://github.com/alirezajafarlou/health-api) — [Live Interactive Spec](https://mr-alj.is-a.dev/health-api/)
 
-A hardened HTTP/HTTPS service monitoring microservice and web dashboard built with Node.js, Express, and PostgreSQL.
+Hardened HTTP/HTTPS uptime monitoring microservice and web dashboard built with **Node.js, Express, and PostgreSQL**.
 
-**Technical Highlights:**
+- **Image Optimization:** Built on `node:24-bookworm-slim` excluding dev dependencies, shrinking the production image from **1.7 GB to 410 MB**
+- **SSRF Defense:** Blocks RFC 1918 private IPv4/IPv6 ranges and mitigates DNS rebinding probes
+- **Persistence & Telemetry:** Normalized PostgreSQL check-history storage with automated background probing and monochrome dashboard
+- **Automated CI/CD:** GitHub Actions pipeline gating ESLint, Prettier, Jest, and Supertest before publishing signed images to GHCR
 
-- Automated background HTTP/HTTPS health checks with configurable timeout handling and real-time status tracking
-- REST API and web dashboard (monochrome light/dark themes) to register, search, edit, and delete monitored endpoints
-- PostgreSQL persistence with normalized service and check history storage
-- SSRF protection blocking RFC 1918 private IPv4/IPv6 ranges and DNS rebinding probes
-- Production Docker image built on `node:24-bookworm-slim` excluding dev dependencies, reducing image size from **1.7 GB to 410 MB**
-- Automated CI/CD pipeline via GitHub Actions running ESLint, Prettier, Jest, and Supertest before publishing images to GHCR
+---
 
 ## Tech Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/LINUX-000000?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/ARCH_LINUX-000000?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
-  <img src="https://img.shields.io/badge/DEBIAN-000000?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
-  <img src="https://img.shields.io/badge/BASH-000000?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/DOCKER-000000?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GITHUB_ACTIONS-000000?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/GIT-000000?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GITHUB-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/NGINX-000000?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/CLOUDFLARE-000000?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/OPENSTACK-000000?style=flat-square&logo=openstack&logoColor=white" alt="OpenStack" />
-  <img src="https://img.shields.io/badge/POSTGRESQL-000000?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/REDIS-000000?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/SQLITE-000000?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/NODE.JS-000000?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/EXPRESS-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/JEST-000000?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/LINUX-121216?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/ARCH_LINUX-121216?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
+  <img src="https://img.shields.io/badge/DEBIAN-121216?style=flat-square&logo=debian&logoColor=white" alt="Debian" />
+  <img src="https://img.shields.io/badge/BASH-121216?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/DOCKER-121216?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GITHUB_ACTIONS-121216?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/NGINX-121216?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/CLOUDFLARE-121216?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/OPENSTACK-121216?style=flat-square&logo=openstack&logoColor=white" alt="OpenStack" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-121216?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/REDIS-121216?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/NODE.JS-121216?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/JEST-121216?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
 </p>
 
 ---
 
-## GitHub Stats
+## GitHub Telemetry
 
 <div align="center">
   <p>
@@ -79,20 +85,4 @@ A hardened HTTP/HTTPS service monitoring microservice and web dashboard built wi
 
 ---
 
-## Learning in Public
-
-I maintain a public engineering log documenting infrastructure setups, debugging sessions, Linux internals, and deployment notes:
-
-- **Public Log:** [@aljdevlog](https://t.me/aljdevlog)
-
----
-
-## Connect
-
-- **Portfolio & Shell:** [mr-alj.is-a.dev](https://mr-alj.is-a.dev)
-- **LinkedIn:** [linkedin.com/in/alirezajafarlou](https://linkedin.com/in/alirezajafarlou)
-- **Telegram (Work):** [@alirezajafarlouwork](https://t.me/alirezajafarlouwork)
-- **Telegram (Personal):** [@aljdev](https://t.me/aljdev)
-- **Email:** `alirezajafarlou.work@gmail.com`
-
-> *Building in public — one bug, fix, and deployment at a time.*
+> **Engineering Log:** [@aljdevlog](https://t.me/aljdevlog) · **Personal:** [@aljdev](https://t.me/aljdev) · *Building in public — one bug, fix, and deployment at a time.*

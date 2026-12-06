@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=alirezajafarlou&show_icons=true&bg_color=000000&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff&border_color=27272a&border_radius=0
+          options: username=alirezajafarlou&show_icons=true&bg_color=0a0a0d&title_color=f0f0f2&text_color=c4c4cc&icon_color=ffffff&border_color=18181f&border_radius=14
           path: stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -28,7 +28,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=alirezajafarlou&layout=compact&bg_color=000000&title_color=ffffff&text_color=a1a1aa&border_color=27272a&border_radius=0
+          options: username=alirezajafarlou&layout=compact&bg_color=0a0a0d&title_color=f0f0f2&text_color=c4c4cc&border_color=18181f&border_radius=14
           path: langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -36,7 +36,7 @@ jobs:
       - name: Generate Streak SVG
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=alirezajafarlou&background=000000&border=27272a&stroke=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a&border_radius=0
+          options: user=alirezajafarlou&background=0a0a0d&border=18181f&stroke=18181f&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=f0f0f2&currStreakLabel=c4c4cc&sideLabels=8a8a96&dates=565662&border_radius=14
           path: streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
